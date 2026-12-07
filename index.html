@@ -1,0 +1,2753 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по химии</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по химии для учителей по преподаванию учебного предмета в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Таблицы, формулы, химические реакции, расчёты, белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 820px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 3px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .formula-box {
+      border: 1px dashed #000000;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .formula-box h4 {
+      margin-top: 0;
+    }
+
+    .formula {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 18px;
+      text-align: center;
+      padding: 10px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .formula sub,
+    .formula sup {
+      font-size: 70%;
+    }
+
+    .chem {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      overflow-wrap: anywhere;
+    }
+
+    .chem-list {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .chem-list li {
+      border: 1px solid #000000;
+      border-radius: 12px;
+      padding: 10px 12px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      border-width: 3px;
+      padding: 11px 13px 11px 41px;
+      font-weight: 850;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .scheme-svg .bold {
+      font-weight: 900;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout,
+      .formula-box {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по химии • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#subject">предмет</a>
+        <a href="#program">программа</a>
+        <a href="#representations">язык</a>
+        <a href="#theory">теория</a>
+        <a href="#inorganic">неорганика</a>
+        <a href="#organic">органика</a>
+        <a href="#reactions">реакции</a>
+        <a href="#calculations">расчёты</a>
+        <a href="#tables">таблицы</a>
+        <a href="#methods">методика</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по химии</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебного предмета в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, систематизировать теоретические
+          знания, отработать таблицы, формулы, химический язык, расчётные задачи и выстроить
+          системную подготовку к экзамену без механического прорешивания вариантов.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">печать / pdf</button>
+          <a class="btn" href="#tables">таблицы и формулы</a>
+          <a class="btn" href="#calculations">расчёты</a>
+          <a class="btn" href="#checklist">чек-лист учителя</a>
+          <a class="btn" href="#support">поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="краткая информация о документе">
+        <h3>быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>16</strong>
+            <span>разделов</span>
+          </div>
+          <div class="metric">
+            <strong>14</strong>
+            <span>таблиц</span>
+          </div>
+          <div class="metric">
+            <strong>3</strong>
+            <span>задачи с решением</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: анализ типичных проблем подготовки участников ЕГЭ по химии,
+          методические рекомендации А.А. Кавериной, М.Г. Снастиной, 2020 г.,
+          открытые банковские материалы ФИПИ.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. зачем нужен проект</h2>
+      <p>
+        Частой причиной учебной неуспешности обучающихся является слабая сформированность
+        метапредметных умений и/или существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        Химия для сдачи единого государственного экзамена является предметом по выбору,
+        поэтому результаты ЕГЭ не отражают уровня подготовки всех обучающихся средней школы.
+        Однако выявленные проблемы в подготовке характерны для всех обучающихся с низкими
+        образовательными результатами.
+      </p>
+      <p>
+        На основе анализа результатов участников экзамена удалось выявить наиболее характерные
+        пробелы: обучающиеся смешивают разные понятия, применяя признаки одного понятия к другому,
+        затрудняются в переносе знаний на новые факты и в установлении логических связей между
+        отдельными элементами содержания, недостаточно владеют химическим языком.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> по итогам диагностики складывается содержательная
+          картина проблем в обучении каждого класса, которая берётся за основу адресной
+          корректировки методики работы учителя и образовательных программ.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Какое правило применить?»,
+          но и <strong>«Как ты это узнал по формуле, таблице, уравнению или свойству вещества?»</strong>
+        </p>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>2. диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает
+        в классе или у конкретного ученика.
+      </p>
+
+      <table>
+        <caption>карта диагностики по химии</caption>
+        <thead>
+          <tr>
+            <th>признак проблемы</th>
+            <th>что проверять</th>
+            <th>первый шаг учителя</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Слабые читательские навыки и работа с информацией</td>
+            <td>
+              Умение понять условие, выделить вещества, реагирующие вещества, продукты,
+              количества, ограничения, таблицу, схему реакции, вопрос задания.
+            </td>
+            <td>
+              Учить выписывать дано, записывать уравнение реакции, отмечать избыток или недостаток,
+              пересказывать условие своими словами.
+            </td>
+          </tr>
+          <tr>
+            <td>Слабая самоорганизация, самоконтроль, самокоррекция</td>
+            <td>
+              Умение планировать решение, проверять коэффициенты, единицы, реалистичность ответа,
+              исправлять ошибку без подсказки.
+            </td>
+            <td>
+              Вводить алгоритм: понял условие → записал реакцию → нашёл количества → вычислил → проверил.
+            </td>
+          </tr>
+          <tr>
+            <td>Пробелы в теоретических основах химии</td>
+            <td>
+              Строение атома, периодический закон, химическая связь, степень окисления,
+              классы неорганических и органических веществ.
+            </td>
+            <td>
+              Возвращаться к опорным таблицам: электронные конфигурации, типы связей,
+              правила степени окисления, классификация веществ.
+            </td>
+          </tr>
+          <tr>
+            <td>Слабые расчётные умения</td>
+            <td>
+              Количество вещества, молярная масса, молярный объём, массовая доля раствора,
+              тепловой эффект, выход продукта, стехиометрия по уравнению.
+            </td>
+            <td>
+              Отдельно тренировать формулы и единицы измерения, использовать справочные таблицы,
+              решать задачи по схеме, а не только тестовые задания.
+            </td>
+          </tr>
+          <tr>
+            <td>Неосвоенная органическая химия</td>
+            <td>
+              Классы органических веществ, общая формула, номенклатура, изомерия,
+              структурные формулы, качественные реакции, цепочки превращений.
+            </td>
+            <td>
+              Начинать с таблицы общих формул и плана: класс → строение → свойства → получение → применение.
+            </td>
+          </tr>
+          <tr>
+            <td>Массовые одинаковые пробелы в классе</td>
+            <td>
+              Одни и те же ошибки в уравнениях реакций, расчётах, классификации веществ,
+              органике и термодинамике.
+            </td>
+            <td>
+              Корректировать рабочую программу: включать компенсирующее повторение ключевых тем,
+              индивидуальные и групповые задания.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="subject">
+      <h2>3. особенности предмета «химия»</h2>
+      <p>
+        Химия отличается сочетанием теоретического, фактологического и расчётного компонентов.
+        Для успешного выполнения заданий недостаточно знать правило: нужно уметь применить его
+        к конкретному веществу, реакции, таблице или задаче.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">связь состава и свойств</span>
+          <h3>главная логика курса</h3>
+          <p>
+            Состав → строение → свойства → получение → применение. Именно эта цепочка помогает
+            систематизировать знания о каждом классе веществ.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">фактология</span>
+          <h3>не только правила</h3>
+          <p>
+            Ученик должен знать важнейшие вещества, их формулы, типы реакций, признаки протекания,
+            качественные реакции и области применения.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">расчёты</span>
+          <h3>математическая база</h3>
+          <p>
+            Расчёты по формулам и уравнениям требуют уверенного действия с дробями,
+            пропорциями, единицами, молярной массой и стехиометрическими коэффициентами.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">органика</span>
+          <h3>зона особого риска</h3>
+          <p>
+            Обучающиеся с низким уровнем подготовки часто не освоили органическую химию:
+            классы, номенклатуру, изомерию, структурные формулы и реакции.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">уравнения</span>
+          <h3>химический язык</h3>
+          <p>
+            Запись уравнений реакций — не формальность. Она помогает проверить, верно ли ученик
+            понимает состав продуктов, коэффициенты и тип реакции.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">экзамен</span>
+          <h3>не натаскивание</h3>
+          <p>
+            Тестовые задания можно использовать на этапе подготовки, но их выполнение нужно
+            сопровождать комментариями с привлечением теоретического материала.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2>4. корректировка образовательной программы</h2>
+      <p>
+        Если в классе высокая доля обучающихся с рисками учебной неуспешности, обычная уроковая
+        последовательность может быть недостаточной. Программа должна быть адаптирована под
+        реальный уровень подготовки учащихся.
+      </p>
+
+      <table>
+        <caption>ориентиры по корректировке программы</caption>
+        <thead>
+          <tr>
+            <th>направление</th>
+            <th>что делать</th>
+            <th>зачем</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Компенсирующее повторение</td>
+            <td>
+              Включить повторение ключевых тем основной школы: строение атома, химическая связь,
+              классы неорганических веществ, виды реакций, количество вещества, растворы.
+            </td>
+            <td>
+              Многие ошибки в 10–11 классах вызваны пробелами в базовых понятиях.
+            </td>
+          </tr>
+          <tr>
+            <td>Индивидуальные задания</td>
+            <td>
+              Давать задания на ликвидацию конкретного дефицита: степень окисления, уравнения,
+              органические формулы, расчёты массовой доли.
+            </td>
+            <td>
+              Помогает ученику увидеть личный прогресс и не теряться в общем потоке.
+            </td>
+          </tr>
+          <tr>
+            <td>Групповая работа</td>
+            <td>
+              Использовать малые группы при одинаковых пробелах: взаимопроверка уравнений,
+              составление таблиц, объяснение решения вслух.
+            </td>
+            <td>
+              Сильные ученики помогают слабым, а слабые получают безопасную среду для вопроса.
+            </td>
+          </tr>
+          <tr>
+            <td>Комментированное решение</td>
+            <td>
+              Требовать не только ответ, но и пояснение: какое вещество, какая связь, какой закон,
+              какая формула, какая проверка.
+            </td>
+            <td>
+              Переводит неосознаваемое знание в предметное умение.
+            </td>
+          </tr>
+          <tr>
+            <td>Отказ от подмены курса тестами</td>
+            <td>
+              Не сводить подготовку к прорешиванию вариантов. Использовать тематические наборы
+              из открытого банка заданий.
+            </td>
+            <td>
+              Формирует понимание химии, а не навык угадывания.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> подготовка к экзамену не должна подменять обучение химии.
+          Иначе учащиеся учатся выбирать ответ, но не умеют записывать уравнения реакций,
+          работать с таблицами, выполнять расчёты и объяснять свойства веществ.
+        </p>
+      </div>
+    </section>
+
+    <section id="representations">
+      <h2>5. формы представления химической информации</h2>
+      <p>
+        Для химии особенно важно умение переводить условие между несколькими формами
+        представления информации. Слабый ученик часто теряет задачу не в вычислении,
+        а в переходе: текст → формула, формула → уравнение, уравнение → количество вещества,
+        таблица → вывод.
+      </p>
+
+      <table>
+        <caption>формы представления и учебные действия</caption>
+        <thead>
+          <tr>
+            <th>форма</th>
+            <th>примеры</th>
+            <th>что должен уметь ученик</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>словесная</td>
+            <td>
+              Текст задачи, условие, вопрос, описание вещества, явления, процесса.
+            </td>
+            <td>
+              Понять условие, выделить данные, вопрос, тела, процессы, единицы измерения,
+              пересказать своими словами.
+            </td>
+          </tr>
+          <tr>
+            <td>формульная</td>
+            <td>
+              Химические формулы: H<sub>2</sub>O, NaCl, H<sub>2</sub>SO<sub>4</sub>, C<sub>2</sub>H<sub>5</sub>OH.
+            </td>
+            <td>
+              Составить формулу по названию, определить класс вещества, найти молярную массу,
+              проверить валентность и степень окисления.
+            </td>
+          </tr>
+          <tr>
+            <td>структурная</td>
+            <td>
+              Структурные формулы органических веществ, порядок связей, функциональные группы.
+            </td>
+            <td>
+              Изображать молекулу так, чтобы был виден углеродный скелет и группа:
+              OH, COOH, CHO, NH<sub>2</sub>, COO.
+            </td>
+          </tr>
+          <tr>
+            <td>уравнительная</td>
+            <td>
+              Уравнения реакций, ионные уравнения, термохимические уравнения.
+            </td>
+            <td>
+              Записывать реакцию, расставлять коэффициенты, указывать продукты,
+              агрегатное состояние, признаки реакции.
+            </td>
+          </tr>
+          <tr>
+            <td>таблично-графическая</td>
+            <td>
+              Таблицы классов веществ, качественные реакции, периодические закономерности,
+              графики зависимости массы, объёма, температуры.
+            </td>
+            <td>
+              Находить нужную строку, сравнивать вещества, переводить таблицу в вывод
+              или расчёт.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>схема: логика изучения вещества</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 170" role="img" aria-label="схема связи состава строения свойств получения и применения вещества">
+            <rect x="20" y="55" width="120" height="60"></rect>
+            <text x="80" y="80" text-anchor="middle">состав</text>
+            <text x="80" y="98" text-anchor="middle" class="small">формула</text>
+
+            <line x1="140" y1="85" x2="175" y2="85"></line>
+            <polygon points="175,85 165,80 165,90"></polygon>
+
+            <rect x="180" y="55" width="120" height="60"></rect>
+            <text x="240" y="80" text-anchor="middle">строение</text>
+            <text x="240" y="98" text-anchor="middle" class="small">связи, группы</text>
+
+            <line x1="300" y1="85" x2="335" y2="85"></line>
+            <polygon points="335,85 325,80 325,90"></polygon>
+
+            <rect x="340" y="55" width="120" height="60"></rect>
+            <text x="400" y="80" text-anchor="middle">свойства</text>
+            <text x="400" y="98" text-anchor="middle" class="small">физические, химические</text>
+
+            <line x1="460" y1="85" x2="495" y2="85"></line>
+            <polygon points="495,85 485,80 485,90"></polygon>
+
+            <rect x="500" y="55" width="120" height="60"></rect>
+            <text x="560" y="80" text-anchor="middle">получение</text>
+            <text x="560" y="98" text-anchor="middle" class="small">реакции</text>
+
+            <line x1="620" y1="85" x2="655" y2="85"></line>
+            <polygon points="655,85 645,80 645,90"></polygon>
+
+            <rect x="660" y="55" width="80" height="60"></rect>
+            <text x="700" y="80" text-anchor="middle">примене-</text>
+            <text x="700" y="98" text-anchor="middle">ние</text>
+          </svg>
+        </article>
+
+        <article class="scheme-card">
+          <h3>схема: алгоритм расчётной задачи</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 190" role="img" aria-label="алгоритм решения расчётной задачи по химии">
+            <rect x="20" y="65" width="120" height="60"></rect>
+            <text x="80" y="90" text-anchor="middle">условие</text>
+            <text x="80" y="108" text-anchor="middle" class="small">дано, найти</text>
+
+            <line x1="140" y1="95" x2="175" y2="95"></line>
+            <polygon points="175,95 165,90 165,100"></polygon>
+
+            <rect x="180" y="65" width="120" height="60"></rect>
+            <text x="240" y="90" text-anchor="middle">уравнение</text>
+            <text x="240" y="108" text-anchor="middle" class="small">коэффициенты</text>
+
+            <line x1="300" y1="95" x2="335" y2="95"></line>
+            <polygon points="335,95 325,90 325,100"></polygon>
+
+            <rect x="340" y="65" width="120" height="60"></rect>
+            <text x="400" y="90" text-anchor="middle">количество</text>
+            <text x="400" y="108" text-anchor="middle" class="small">n = m / M</text>
+
+            <line x1="460" y1="95" x2="495" y2="95"></line>
+            <polygon points="495,95 485,90 485,100"></polygon>
+
+            <rect x="500" y="65" width="120" height="60"></rect>
+            <text x="560" y="90" text-anchor="middle">стехиометрия</text>
+            <text x="560" y="108" text-anchor="middle" class="small">по уравнению</text>
+
+            <line x1="620" y1="95" x2="655" y2="95"></line>
+            <polygon points="655,95 645,90 645,100"></polygon>
+
+            <rect x="660" y="65" width="80" height="60"></rect>
+            <text x="700" y="90" text-anchor="middle">ответ</text>
+            <text x="700" y="108" text-anchor="middle" class="small">проверка</text>
+          </svg>
+        </article>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический акцент:</strong> слабый ученик часто «видит» формулу,
+          но не понимает её как модель вещества. Нужно регулярно спрашивать:
+          «Какой класс вещества?», «Какая функциональная группа?», «Какая реакция возможна?»,
+          «Какие данные нужны для расчёта?».
+        </p>
+      </div>
+    </section>
+
+    <section id="theory">
+      <h2>6. теоретические основы химии</h2>
+      <p>
+        В составе этого блока присутствуют следующие содержательные линии: современные
+        представления о строении атомов; периодический закон и периодическая система
+        химических элементов Д.И. Менделеева; химическая связь и строение вещества.
+      </p>
+
+      <h3>строение атома</h3>
+      <p>
+        Атом — электронейтральная частица, состоящая из положительно заряженного ядра
+        и вращающихся вокруг него отрицательно заряженных электронов.
+      </p>
+
+      <table>
+        <caption>таблица 1. основные характеристики элементарных частиц</caption>
+        <thead>
+          <tr>
+            <th>элементарная частица</th>
+            <th>обозначение</th>
+            <th>заряд, условно</th>
+            <th>массовое число</th>
+            <th>масса, а.е.м.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>электрон</td>
+            <td class="chem">e<sup>−</sup></td>
+            <td>−1</td>
+            <td>0</td>
+            <td>5,5 · 10<sup>−4</sup></td>
+          </tr>
+          <tr>
+            <td>протон</td>
+            <td class="chem">p<sup>+</sup></td>
+            <td>+1</td>
+            <td>1</td>
+            <td>1,0073</td>
+          </tr>
+          <tr>
+            <td>нейтрон</td>
+            <td class="chem">n<sup>0</sup></td>
+            <td>0</td>
+            <td>1</td>
+            <td>1,0087</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <caption>таблица 2. связь строения атома и периодической системы</caption>
+        <thead>
+          <tr>
+            <th>строение атома</th>
+            <th>периодическая система химических элементов</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>заряд ядра атома</td>
+            <td>порядковый номер элемента</td>
+          </tr>
+          <tr>
+            <td>число протонов в ядре</td>
+            <td>порядковый номер элемента</td>
+          </tr>
+          <tr>
+            <td>число нейтронов в ядре</td>
+            <td>разность между массовым числом и порядковым номером</td>
+          </tr>
+          <tr>
+            <td>общее число электронов</td>
+            <td>порядковый номер элемента</td>
+          </tr>
+          <tr>
+            <td>число электронов на внешнем слое</td>
+            <td>номер главной подгруппы, для элементов главных подгрупп</td>
+          </tr>
+          <tr>
+            <td>число электронных слоёв</td>
+            <td>номер периода</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>электронные формулы</h3>
+      <p>
+        Электронная формула показывает распределение электронов в атоме по энергетическим
+        уровням, подуровням и орбиталям. Экспериментально установлено, что атомные орбитали
+        заполняются электронами в следующем порядке:
+      </p>
+
+      <div class="formula-box">
+        <h4>порядок заполнения орбиталей</h4>
+        <p class="formula">1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d &lt; 4p &lt; 5s ...</p>
+        <p>
+          Сначала заполняется 4s-орбиталь, затем 3d-орбиталь.
+        </p>
+      </div>
+
+      <table>
+        <caption>примеры электронных формул</caption>
+        <thead>
+          <tr>
+            <th>элемент или частица</th>
+            <th>электронная формула</th>
+            <th>комментарий</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="chem">H</td>
+            <td class="chem">1s<sup>1</sup></td>
+            <td>один электрон на 1s-орбитали</td>
+          </tr>
+          <tr>
+            <td class="chem">He</td>
+            <td class="chem">1s<sup>2</sup></td>
+            <td>завершённый внешний слой</td>
+          </tr>
+          <tr>
+            <td class="chem">Li</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>1</sup></td>
+            <td>внешний слой: 2s<sup>1</sup></td>
+          </tr>
+          <tr>
+            <td class="chem">O</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>4</sup></td>
+            <td>внешний слой: 2s<sup>2</sup>2p<sup>4</sup></td>
+          </tr>
+          <tr>
+            <td class="chem">Na</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>1</sup></td>
+            <td>внешний слой: 3s<sup>1</sup></td>
+          </tr>
+          <tr>
+            <td class="chem">Cl</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>5</sup></td>
+            <td>внешний слой: 3s<sup>2</sup>3p<sup>5</sup></td>
+          </tr>
+          <tr>
+            <td class="chem">Ca</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>2</sup></td>
+            <td>внешний слой: 4s<sup>2</sup></td>
+          </tr>
+          <tr>
+            <td class="chem">Sc</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>2</sup>3d<sup>1</sup></td>
+            <td>после 4s начинает заполняться 3d</td>
+          </tr>
+          <tr>
+            <td class="chem">Cr</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>1</sup>3d<sup>5</sup></td>
+            <td>проскок электрона для устойчивого полупустого 3d-подуровня</td>
+          </tr>
+          <tr>
+            <td class="chem">Cu</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>1</sup>3d<sup>10</sup></td>
+            <td>проскок электрона для устойчивого заполненного 3d-подуровня</td>
+          </tr>
+          <tr>
+            <td class="chem">Zn</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>2</sup>3d<sup>10</sup></td>
+            <td>заполненные 4s и 3d</td>
+          </tr>
+          <tr>
+            <td class="chem">Br</td>
+            <td class="chem">1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>2</sup>3d<sup>10</sup>4p<sup>5</sup></td>
+            <td>внешний слой: 4s<sup>2</sup>4p<sup>5</sup></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> электронные конфигурации атомов удобно изображать в виде
+          графических схем, где электроны обозначают стрелками. Такие схемы позволяют увидеть
+          наличие в атомах спаренных и неспаренных электронов.
+        </p>
+      </div>
+
+      <h3>периодический закон</h3>
+      <p>
+        Современная формулировка периодического закона Д.И. Менделеева: свойства элементов,
+        а также свойства образуемых ими соединений находятся в периодической зависимости
+        от величины заряда ядер их атомов.
+      </p>
+
+      <table>
+        <caption>закономерности изменения свойств элементов</caption>
+        <thead>
+          <tr>
+            <th>в периоде, слева направо</th>
+            <th>в главной подгруппе, сверху вниз</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>металлические и восстановительные свойства ослабевают</td>
+            <td>металлические и восстановительные свойства усиливаются</td>
+          </tr>
+          <tr>
+            <td>неметаллические и окислительные свойства усиливаются</td>
+            <td>неметаллические и окислительные свойства ослабевают</td>
+          </tr>
+          <tr>
+            <td>электроотрицательность возрастает</td>
+            <td>электроотрицательность уменьшается</td>
+          </tr>
+          <tr>
+            <td>энергия ионизации увеличивается</td>
+            <td>энергия ионизации уменьшается</td>
+          </tr>
+          <tr>
+            <td>основные свойства высших оксидов и гидроксидов ослабевают</td>
+            <td>основные свойства высших оксидов и гидроксидов усиливаются</td>
+          </tr>
+          <tr>
+            <td>кислотные свойства высших оксидов и гидроксидов возрастают</td>
+            <td>кислотные свойства высших оксидов и гидроксидов ослабевают</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>химическая связь</h3>
+      <table>
+        <caption>таблица 3. виды химической связи</caption>
+        <thead>
+          <tr>
+            <th>вид связи</th>
+            <th>способ образования</th>
+            <th>примеры</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ковалентная неполярная</td>
+            <td>
+              за счёт общих электронных пар между атомами неметаллов с одинаковой электроотрицательностью
+            </td>
+            <td class="chem">N<sub>2</sub>, Cl<sub>2</sub>, O<sub>2</sub>, P<sub>4</sub></td>
+          </tr>
+          <tr>
+            <td>ковалентная полярная</td>
+            <td>
+              между атомами разных элементов-неметаллов, общая электронная пара смещена
+            </td>
+            <td class="chem">HCl, SO<sub>2</sub>, H<sub>2</sub>O, NH<sub>3</sub></td>
+          </tr>
+          <tr>
+            <td>ионная</td>
+            <td>
+              за счёт электростатического притяжения разноимённых ионов
+            </td>
+            <td class="chem">KF, CaO, MgCl<sub>2</sub>, NaCl</td>
+          </tr>
+          <tr>
+            <td>металлическая</td>
+            <td>
+              за счёт притяжения положительных ионов металлов и обобществлённых электронов
+            </td>
+            <td class="chem">Fe, Na, Cu, Al</td>
+          </tr>
+          <tr>
+            <td>водородная</td>
+            <td>
+              между атомом водорода одной молекулы и электроотрицательным атомом другой молекулы
+            </td>
+            <td class="chem">H<sub>2</sub>O, HF, NH<sub>3</sub>, белки, ДНК</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>степень окисления</h3>
+      <ol class="algorithm">
+        <li>Степень окисления элемента в составе простого вещества равна нулю.</li>
+        <li>
+          Ряд элементов проявляет постоянную степень окисления:
+          фтор −1, щелочные металлы +1, щелочноземельные металлы, бериллий, магний, цинк +2,
+          алюминий +3.
+        </li>
+        <li>
+          Кислород, как правило, −2, кроме пероксидов, например H<sub>2</sub>O<sub>2</sub>,
+          где кислород −1, и OF<sub>2</sub>, где кислород +2.
+        </li>
+        <li>
+          Водород с неметаллами обычно +1, с металлами в гидридах −1.
+          В некоторых соединениях, например SiH<sub>4</sub>, водород проявляет −1.
+        </li>
+        <li>
+          Высшая положительная степень окисления для многих элементов главных подгрупп
+          равна номеру группы, кроме кислорода и фтора.
+        </li>
+        <li>
+          Низшая отрицательная степень окисления равна разности между номером группы и числом 8.
+        </li>
+        <li>
+          Алгебраическая сумма степеней окисления всех атомов в молекуле равна нулю,
+          а в сложном ионе — заряду иона.
+        </li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Пример:</strong> определим степень окисления марганца в KMnO<sub>4</sub>.
+          Калий +1, кислород −2. Сумма: (+1) + x + 4 · (−2) = 0, откуда x = +7.
+          Марганец проявляет высшую степень окисления +7.
+        </p>
+      </div>
+    </section>
+
+    <section id="inorganic">
+      <h2>7. неорганическая химия</h2>
+      <p>
+        Приступать к повторению и систематизации элементов содержания этого блока следует
+        с классификации неорганических веществ. Многие свойства вещества значительно зависят
+        от его принадлежности к определённому классу.
+      </p>
+
+      <table>
+        <caption>важнейшие классы неорганических веществ</caption>
+        <thead>
+          <tr>
+            <th>класс</th>
+            <th>определение</th>
+            <th>примеры</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>оксиды</td>
+            <td>
+              сложные вещества, состоящие из двух элементов, один из которых кислород
+              в степени окисления −2
+            </td>
+            <td class="chem">CO<sub>2</sub>, CaO, Al<sub>2</sub>O<sub>3</sub>, SO<sub>3</sub>, NO</td>
+          </tr>
+          <tr>
+            <td>основания</td>
+            <td>
+              сложные вещества, при диссоциации которых в качестве анионов образуются
+              только гидроксид-ионы
+            </td>
+            <td class="chem">NaOH, Ba(OH)<sub>2</sub>, Cu(OH)<sub>2</sub></td>
+          </tr>
+          <tr>
+            <td>амфотерные гидроксиды</td>
+            <td>
+              гидроксиды, реагирующие как с кислотами, так и с основаниями
+            </td>
+            <td class="chem">Be(OH)<sub>2</sub>, Zn(OH)<sub>2</sub>, Al(OH)<sub>3</sub></td>
+          </tr>
+          <tr>
+            <td>кислоты</td>
+            <td>
+              сложные вещества, при диссоциации которых образуются катионы водорода
+              и анионы кислотных остатков
+            </td>
+            <td class="chem">HCl, H<sub>2</sub>SO<sub>4</sub>, HNO<sub>3</sub>, H<sub>2</sub>S</td>
+          </tr>
+          <tr>
+            <td>средние соли</td>
+            <td>
+              продукты полного замещения атомов водорода кислоты на металл
+            </td>
+            <td class="chem">NaCl, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>, K<sub>2</sub>SO<sub>4</sub></td>
+          </tr>
+          <tr>
+            <td>кислые соли</td>
+            <td>
+              продукты неполного замещения атомов водорода многоосновной кислоты на металл
+            </td>
+            <td class="chem">NaHCO<sub>3</sub>, NaHSO<sub>4</sub>, Ca(HCO<sub>3</sub>)<sub>2</sub></td>
+          </tr>
+          <tr>
+            <td>основные соли</td>
+            <td>
+              продукты неполного замещения гидроксогрупп основания на кислотный остаток
+            </td>
+            <td class="chem">CuOHCl, Mg(OH)Cl</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>примеры уравнений реакций</h3>
+      <ul class="chem-list">
+        <li class="chem">CaO + CO<sub>2</sub> → CaCO<sub>3</sub> — реакция соединения</li>
+        <li class="chem">Ca + 2H<sub>2</sub>O → Ca(OH)<sub>2</sub> + H<sub>2</sub>↑ — реакция замещения</li>
+        <li class="chem">Al<sub>2</sub>S<sub>3</sub> + 6H<sub>2</sub>O → 2Al(OH)<sub>3</sub>↓ + 3H<sub>2</sub>S↑ — реакция обмена, гидролиз</li>
+        <li class="chem">Ca(HCO<sub>3</sub>)<sub>2</sub> → CaCO<sub>3</sub>↓ + CO<sub>2</sub>↑ + H<sub>2</sub>O — реакция разложения</li>
+        <li class="chem">KOH + HCl → KCl + H<sub>2</sub>O — реакция обмена, нейтрализация</li>
+        <li class="chem">Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu — реакция замещения</li>
+        <li class="chem">2KClO<sub>3</sub> → 2KCl + 3O<sub>2</sub>↑ — реакция разложения с катализатором</li>
+        <li class="chem">N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub> — обратимая реакция соединения</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Методический совет:</strong> при выполнении тестовых заданий по неорганической
+          химии целесообразно вести запись химических формул и уравнений реакций, даже если
+          это требование напрямую не прописано в условии. Это повышает вероятность верного
+          выполнения и помогает увидеть ошибку в коэффициентах или продуктах реакции.
+        </p>
+      </div>
+    </section>
+
+    <section id="organic">
+      <h2>8. органическая химия</h2>
+      <p>
+        В процессе систематизации, обобщения и повторения важнейших понятий и теорий
+        органической химии надо обратить внимание обучающихся на чётко выраженную связь
+        состава, строения, свойств и применения органических веществ.
+      </p>
+
+      <h3>план характеристики класса</h3>
+      <ol class="algorithm">
+        <li>класс и общая формула класса.</li>
+        <li>особенности строения молекул веществ.</li>
+        <li>гомологический ряд и номенклатура веществ.</li>
+        <li>типы изомерии.</li>
+        <li>физические свойства важнейших веществ.</li>
+        <li>химические свойства веществ.</li>
+        <li>способы получения веществ.</li>
+        <li>области применения важнейших веществ.</li>
+      </ol>
+
+      <table>
+        <caption>таблица 6. общие формулы органических соединений</caption>
+        <thead>
+          <tr>
+            <th>общая формула</th>
+            <th>класс</th>
+            <th>пример</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n+2</sub></td>
+            <td>алканы</td>
+            <td class="chem">CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>, бутан</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n</sub></td>
+            <td>алкены</td>
+            <td class="chem">CH<sub>2</sub>=CH–CH<sub>2</sub>–CH<sub>3</sub>, бутен-1</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n</sub></td>
+            <td>циклоалканы</td>
+            <td class="chem">циклобутан, циклопентан</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n−2</sub></td>
+            <td>алкины</td>
+            <td class="chem">CH≡C–CH<sub>2</sub>–CH<sub>3</sub>, бутин-1</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n−2</sub></td>
+            <td>алкадиены</td>
+            <td class="chem">CH<sub>2</sub>=CH–CH=CH<sub>2</sub>, бутадиен-1,3</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n−6</sub></td>
+            <td>арены</td>
+            <td class="chem">C<sub>6</sub>H<sub>6</sub>, бензол; C<sub>6</sub>H<sub>5</sub>CH<sub>3</sub>, толуол</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n+2</sub>O</td>
+            <td>предельные одноатомные спирты</td>
+            <td class="chem">CH<sub>3</sub>–CH<sub>2</sub>–OH, этанол</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n+2</sub>O</td>
+            <td>простые эфиры</td>
+            <td class="chem">CH<sub>3</sub>–O–CH<sub>3</sub>, диметиловый эфир</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n+2</sub>O<sub>2</sub></td>
+            <td>двухатомные спирты</td>
+            <td class="chem">HO–CH<sub>2</sub>–CH<sub>2</sub>–OH, этиленгликоль</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n+2</sub>O<sub>3</sub></td>
+            <td>трёхатомные спирты</td>
+            <td class="chem">глицерин, пропантриол-1,2,3</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n−6</sub>O</td>
+            <td>фенолы</td>
+            <td class="chem">C<sub>6</sub>H<sub>5</sub>OH, фенол</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n</sub>O</td>
+            <td>альдегиды</td>
+            <td class="chem">CH<sub>3</sub>CHO, этаналь</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n</sub>O</td>
+            <td>кетоны</td>
+            <td class="chem">CH<sub>3</sub>COCH<sub>3</sub>, пропанон</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub></td>
+            <td>карбоновые кислоты</td>
+            <td class="chem">CH<sub>3</sub>COOH, уксусная кислота</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub></td>
+            <td>сложные эфиры</td>
+            <td class="chem">CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>, этилацетат</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n+3</sub>N</td>
+            <td>амины</td>
+            <td class="chem">CH<sub>3</sub>NH<sub>2</sub>, метиламин</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>H<sub>2n−5</sub>N</td>
+            <td>ароматические амины</td>
+            <td class="chem">C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>, анилин</td>
+          </tr>
+          <tr>
+            <td class="chem">C<sub>n</sub>(H<sub>2</sub>O)<sub>m</sub>, историческая форма</td>
+            <td>углеводы</td>
+            <td class="chem">глюкоза C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, сахароза C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, крахмал (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> общая формула углеводов в виде C<sub>n</sub>(H<sub>2</sub>O)<sub>m</sub>
+          является упрощённой исторической записью. Она не является строгой формулой всех углеводов,
+          но полезна для школьной систематизации.
+        </p>
+      </div>
+
+      <h3>качественные реакции</h3>
+      <table>
+        <caption>таблица 7. качественные реакции органических соединений</caption>
+        <thead>
+          <tr>
+            <th>класс или вещество</th>
+            <th>реактив</th>
+            <th>признак реакции</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>алкены</td>
+            <td class="chem">Br<sub>2</sub>, бромная вода</td>
+            <td>обесцвечивание раствора</td>
+          </tr>
+          <tr>
+            <td>алкадиены</td>
+            <td class="chem">Br<sub>2</sub>, бромная вода</td>
+            <td>обесцвечивание раствора</td>
+          </tr>
+          <tr>
+            <td>алкины</td>
+            <td class="chem">Br<sub>2</sub>, бромная вода</td>
+            <td>обесцвечивание раствора</td>
+          </tr>
+          <tr>
+            <td>алкины с концевой тройной связью</td>
+            <td class="chem">[Ag(NH<sub>3</sub>)<sub>2</sub>]OH или Cu<sub>2</sub>Cl<sub>2</sub> в аммиаке</td>
+            <td>образование осадка</td>
+          </tr>
+          <tr>
+            <td>одноатомные спирты</td>
+            <td class="chem">Na</td>
+            <td>выделение водорода</td>
+          </tr>
+          <tr>
+            <td>многоатомные спирты</td>
+            <td class="chem">Cu(OH)<sub>2</sub></td>
+            <td>растворение осадка, ярко-синий раствор</td>
+          </tr>
+          <tr>
+            <td>фенолы</td>
+            <td class="chem">Br<sub>2</sub>, бромная вода</td>
+            <td>белый осадок</td>
+          </tr>
+          <tr>
+            <td>фенолы</td>
+            <td class="chem">FeCl<sub>3</sub></td>
+            <td>фиолетовое окрашивание</td>
+          </tr>
+          <tr>
+            <td>альдегиды</td>
+            <td class="chem">[Ag(NH<sub>3</sub>)<sub>2</sub>]OH</td>
+            <td>реакция серебряного зеркала</td>
+          </tr>
+          <tr>
+            <td>альдегиды</td>
+            <td class="chem">Cu(OH)<sub>2</sub>, нагревание</td>
+            <td>кирпично-красный осадок</td>
+          </tr>
+          <tr>
+            <td>карбоновые кислоты</td>
+            <td class="chem">Na, NaHCO<sub>3</sub>, карбонаты</td>
+            <td>выделение газа</td>
+          </tr>
+          <tr>
+            <td>глюкоза</td>
+            <td class="chem">[Ag(NH<sub>3</sub>)<sub>2</sub>]OH</td>
+            <td>выделение серебра</td>
+          </tr>
+          <tr>
+            <td>крахмал</td>
+            <td class="chem">I<sub>2</sub></td>
+            <td>синее окрашивание</td>
+          </tr>
+          <tr>
+            <td>белки</td>
+            <td class="chem">концентрированная HNO<sub>3</sub></td>
+            <td>жёлтое окрашивание, ксантопротеиновая реакция</td>
+          </tr>
+          <tr>
+            <td>белки</td>
+            <td class="chem">Cu(OH)<sub>2</sub>, NaOH</td>
+            <td>фиолетовое окрашивание, биуретовая реакция</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> при выполнении заданий по органической химии обязательным
+          становится использование структурных формул, однозначно определяющих порядок связи
+          атомов, взаимное расположение заместителей и функциональных групп.
+        </p>
+      </div>
+    </section>
+
+    <section id="reactions">
+      <h2>9. химические реакции</h2>
+      <p>
+        Для обобщения знаний о классификации химических реакций можно предложить составить
+        обобщающую таблицу. Важно обратить внимание обучающихся, что одна и та же химическая
+        реакция может относиться к разным группам реакций в зависимости от принципа классификации.
+      </p>
+
+      <table>
+        <caption>таблица 8. классификация химических реакций</caption>
+        <thead>
+          <tr>
+            <th>принцип классификации</th>
+            <th>типы химических реакций</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>по числу и составу исходных веществ и продуктов</td>
+            <td>соединения, разложения, замещения, обмена, нейтрализации</td>
+          </tr>
+          <tr>
+            <td>по тепловому эффекту</td>
+            <td>экзотермические, эндотермические</td>
+          </tr>
+          <tr>
+            <td>по изменению степеней окисления</td>
+            <td>окислительно-восстановительные, без изменения степеней окисления</td>
+          </tr>
+          <tr>
+            <td>по признаку обратимости</td>
+            <td>обратимые, необратимые</td>
+          </tr>
+          <tr>
+            <td>по использованию катализатора</td>
+            <td>каталитические, некаталитические</td>
+          </tr>
+          <tr>
+            <td>по наличию границы раздела фаз</td>
+            <td>гомогенные, гетерогенные</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>скорость химической реакции</h3>
+      <p>
+        Скорость гомогенной химической реакции есть изменение концентрации реагирующих
+        веществ в единицу времени:
+      </p>
+
+      <div class="formula-box">
+        <h4>средняя скорость реакции</h4>
+        <p class="formula">v = |ΔC| / Δt</p>
+        <p>
+          где C — концентрация вещества, t — время.
+        </p>
+      </div>
+
+      <table>
+        <caption>таблица 9. факторы, влияющие на скорость реакции</caption>
+        <thead>
+          <tr>
+            <th>фактор</th>
+            <th>влияние</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>природа реагирующих веществ</td>
+            <td>более активные вещества вступают в реакции с большей скоростью</td>
+          </tr>
+          <tr>
+            <td>концентрация реагентов</td>
+            <td>увеличение концентрации обычно приводит к увеличению скорости</td>
+          </tr>
+          <tr>
+            <td>давление в системе</td>
+            <td>для газов: чем выше давление, тем больше скорость реакции</td>
+          </tr>
+          <tr>
+            <td>площадь соприкосновения</td>
+            <td>для гетерогенных процессов: чем сильнее измельчены вещества, тем выше скорость</td>
+          </tr>
+          <tr>
+            <td>температура</td>
+            <td>при нагревании на каждые 10 °C скорость большинства реакций возрастает в 2–4 раза, правило Вант-Гоффа</td>
+          </tr>
+          <tr>
+            <td>катализатор или ингибитор</td>
+            <td>катализатор ускоряет реакцию, ингибитор замедляет</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="formula-box">
+        <h4>правило Вант-Гоффа</h4>
+        <p class="formula">v<sub>2</sub> = v<sub>1</sub> · γ<sup>(T<sub>2</sub> − T<sub>1</sub>) / 10</sup></p>
+        <p>
+          где γ — температурный коэффициент скорости реакции, обычно равен 2–4.
+        </p>
+      </div>
+
+      <h3>химическое равновесие</h3>
+      <p>
+        Химическое равновесие — состояние системы, при котором скорость прямой реакции
+        равна скорости обратной. Если на систему оказывать внешнее воздействие, равновесие
+        смещается в сторону, ослабляющую это воздействие, принцип Ле Шателье.
+      </p>
+
+      <table>
+        <caption>смещение химического равновесия</caption>
+        <thead>
+          <tr>
+            <th>изменение условия</th>
+            <th>куда смещается равновесие</th>
+            <th>пример</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>увеличение концентрации реагента</td>
+            <td>в сторону продуктов</td>
+            <td class="chem">N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub></td>
+          </tr>
+          <tr>
+            <td>увеличение давления</td>
+            <td>в сторону меньшего числа моль газа</td>
+            <td>вправо: 4 моль газа → 2 моль газа</td>
+          </tr>
+          <tr>
+            <td>повышение температуры</td>
+            <td>в сторону эндотермического процесса</td>
+            <td>зависит от знака теплового эффекта</td>
+          </tr>
+          <tr>
+            <td>катализатор</td>
+            <td>не смещает равновесие</td>
+            <td>ускоряет достижение равновесия</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Типичная ошибка:</strong> ученик путает ускорение реакции и смещение равновесия.
+          Катализатор ускоряет и прямую, и обратную реакции, но не изменяет положение равновесия.
+        </p>
+      </div>
+    </section>
+
+    <section id="calculations">
+      <h2>10. расчёты по химическим формулам и уравнениям</h2>
+      <p>
+        Приступая к решению любой расчётной задачи, надо прежде всего внимательно
+        проанализировать условие. Можно сформулировать несколько вопросов:
+      </p>
+      <ul>
+        <li>идёт ли речь в условии задания о химических процессах?</li>
+        <li>какие вещества вступают в реакцию, какие образуются?</li>
+        <li>какие физические величины даны в условии задачи?</li>
+        <li>какую физическую величину требуется найти?</li>
+        <li>есть ли избыток одного из реагентов?</li>
+        <li>нужно ли учитывать выход продукта или потери?</li>
+      </ul>
+
+      <h3>алгоритм решения расчётной задачи</h3>
+      <ol class="algorithm">
+        <li>Внимательно прочитать условие и определить, о каком процессе идёт речь.</li>
+        <li>Выписать вещества, которые вступают в реакцию, и продукты реакции.</li>
+        <li>Записать и уравнять химическое уравнение.</li>
+        <li>Отметить известные величины и их единицы.</li>
+        <li>Перевести данные в количество вещества, если это удобно.</li>
+        <li>Использовать стехиометрические коэффициенты для связи веществ.</li>
+        <li>Вычислить искомую величину.</li>
+        <li>Проверить единицы, реалистичность ответа и соответствие вопросу.</li>
+      </ol>
+
+      <table>
+        <caption>таблица 10. основные формулы для расчётов</caption>
+        <thead>
+          <tr>
+            <th>величина</th>
+            <th>обозначение</th>
+            <th>формулы</th>
+            <th>единицы</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>масса</td>
+            <td class="chem">m</td>
+            <td class="chem">m = n · M; m(вещ.) = m(р-ра) · ω; m(р-ра) = V(р-ра) · ρ</td>
+            <td class="chem">г, кг</td>
+          </tr>
+          <tr>
+            <td>объём</td>
+            <td class="chem">V</td>
+            <td class="chem">V(р-ра) = m(р-ра) / ρ; V(газа) = n · V<sub>m</sub></td>
+            <td class="chem">л, м³</td>
+          </tr>
+          <tr>
+            <td>количество вещества</td>
+            <td class="chem">n</td>
+            <td class="chem">n = m / M; n(газа) = V / V<sub>m</sub>; n = N / N<sub>A</sub></td>
+            <td class="chem">моль</td>
+          </tr>
+          <tr>
+            <td>молярная масса</td>
+            <td class="chem">M</td>
+            <td class="chem">M = m / n</td>
+            <td class="chem">г/моль</td>
+          </tr>
+          <tr>
+            <td>число частиц</td>
+            <td class="chem">N</td>
+            <td class="chem">N = n · N<sub>A</sub></td>
+            <td class="chem">шт.</td>
+          </tr>
+          <tr>
+            <td>массовая доля элемента</td>
+            <td class="chem">ω(Э)</td>
+            <td class="chem">ω(Э) = A(Э) · n / M</td>
+            <td class="chem">доля, %</td>
+          </tr>
+          <tr>
+            <td>массовая доля вещества в растворе</td>
+            <td class="chem">ω(вещ.)</td>
+            <td class="chem">ω(вещ.) = m(вещ.) / m(р-ра) · 100%</td>
+            <td class="chem">%</td>
+          </tr>
+          <tr>
+            <td>плотность</td>
+            <td class="chem">ρ</td>
+            <td class="chem">ρ(р-ра) = m(р-ра) / V(р-ра); ρ(газа) = M / V<sub>m</sub></td>
+            <td class="chem">г/мл, г/л, кг/м³</td>
+          </tr>
+          <tr>
+            <td>относительная плотность газа</td>
+            <td class="chem">D<sub>В</sub>(A)</td>
+            <td class="chem">D<sub>В</sub>(A) = M(A) / M(B)</td>
+            <td class="chem">безразмерная</td>
+          </tr>
+          <tr>
+            <td>молярный объём</td>
+            <td class="chem">V<sub>m</sub></td>
+            <td class="chem">22,4 л/моль при н.у.</td>
+            <td class="chem">л/моль</td>
+          </tr>
+          <tr>
+            <td>выход продукта</td>
+            <td class="chem">η</td>
+            <td class="chem">η = m(практ) / m(теор) · 100%</td>
+            <td class="chem">%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>примеры решения задач</h3>
+
+      <h4>задача 1. массовая доля соли в растворе</h4>
+      <p>
+        Определите массовую долю соли в растворе, полученном при добавлении 5 г хлорида
+        калия к 150 г 10%-ного раствора этой соли.
+      </p>
+
+      <div class="callout">
+        <p><strong>решение:</strong></p>
+        <p>1) масса полученного раствора:</p>
+        <p class="chem">m(р-ра 2) = 150 г + 5 г = 155 г.</p>
+        <p>2) масса вещества в исходном растворе:</p>
+        <p class="chem">m(вещ. 1) = 0,1 · 150 г = 15 г.</p>
+        <p>3) масса вещества в полученном растворе:</p>
+        <p class="chem">m(вещ. 2) = 15 г + 5 г = 20 г.</p>
+        <p>4) массовая доля вещества:</p>
+        <p class="chem">ω<sub>2</sub> = 20 / 155 = 0,129, или 12,9%.</p>
+        <p><strong>ответ:</strong> 12,9%.</p>
+      </div>
+
+      <h4>задача 2. объём газа по уравнению реакции</h4>
+      <p>
+        Какой объём азота выделится при полном сгорании 80 л аммиака? Объёмы газов
+        измерены при одинаковых условиях.
+      </p>
+
+      <div class="callout">
+        <p><strong>решение:</strong></p>
+        <p>1) уравнение реакции:</p>
+        <p class="chem">4NH<sub>3</sub> + 3O<sub>2</sub> → 6H<sub>2</sub>O + 2N<sub>2</sub>.</p>
+        <p>2) по уравнению соотношение объёмов аммиака и азота равно:</p>
+        <p class="chem">4 : 2 = 2 : 1.</p>
+        <p>3) объём азота:</p>
+        <p class="chem">V(N<sub>2</sub>) = 0,5 · V(NH<sub>3</sub>) = 0,5 · 80 л = 40 л.</p>
+        <p><strong>ответ:</strong> 40 л.</p>
+      </div>
+
+      <h4>задача 3. количество теплоты по термохимическому уравнению</h4>
+      <p>
+        В соответствии с термохимическим уравнением реакции
+      </p>
+      <div class="formula-box">
+        <p class="formula chem">2H<sub>2</sub>O(ж) = 2H<sub>2</sub>(г) + O<sub>2</sub>(г) − 571 кДж</p>
+      </div>
+      <p>
+        рассчитайте количество теплоты, поглощённой при образовании 2,24 л водорода при н.у.
+      </p>
+
+      <div class="callout">
+        <p><strong>решение:</strong></p>
+        <p>1) количество вещества водорода:</p>
+        <p class="chem">n(H<sub>2</sub>) = 2,24 / 22,4 = 0,1 моль.</p>
+        <p>2) по уравнению на 2 моль H<sub>2</sub> затрачивается 571 кДж.</p>
+        <p>3) пропорция:</p>
+        <p class="chem">2 моль — 571 кДж; 0,1 моль — Q кДж.</p>
+        <p>4) количество теплоты:</p>
+        <p class="chem">Q = 571 · 0,1 / 2 = 28,55 кДж.</p>
+        <p><strong>ответ:</strong> 28,55 кДж.</p>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при решении любой расчётной задачи полезно задать себе вопросы:
+          о каких химических процессах идёт речь; какие вещества вступают в реакцию; какие образуются;
+          есть ли варианты протекания реакции в зависимости от избытка реагента; какие физические
+          величины даны; какую величину нужно найти; как она связана с известными.
+        </p>
+      </div>
+    </section>
+
+    <section id="tables">
+      <h2>11. опорные таблицы, формулы и типичные ошибки</h2>
+      <p>
+        Ниже — компактные опоры, которые можно использовать на уроке, в карточках,
+        в работе над ошибками и при подготовке к экзамену.
+      </p>
+
+      <table>
+        <caption>справочная таблица: важнейшие постоянные и величины</caption>
+        <thead>
+          <tr>
+            <th>величина</th>
+            <th>обозначение</th>
+            <th>значение или формула</th>
+            <th>где применяется</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>постоянная Авогадро</td>
+            <td class="chem">N<sub>A</sub></td>
+            <td class="chem">6,02 · 10<sup>23</sup> моль<sup>−1</sup></td>
+            <td>число молекул, атомов, ионов</td>
+          </tr>
+          <tr>
+            <td>молярный объём газа при н.у.</td>
+            <td class="chem">V<sub>m</sub></td>
+            <td class="chem">22,4 л/моль</td>
+            <td>объём газа ↔ количество вещества</td>
+          </tr>
+          <tr>
+            <td>молярная масса</td>
+            <td class="chem">M</td>
+            <td class="chem">M = m / n</td>
+            <td>масса ↔ количество вещества</td>
+          </tr>
+          <tr>
+            <td>массовая доля</td>
+            <td class="chem">ω</td>
+            <td class="chem">ω = m(вещ.) / m(р-ра) · 100%</td>
+            <td>растворы, концентрации</td>
+          </tr>
+          <tr>
+            <td>выход продукта</td>
+            <td class="chem">η</td>
+            <td class="chem">η = m(практ) / m(теор) · 100%</td>
+            <td>реальные задачи, промышленность</td>
+          </tr>
+          <tr>
+            <td>скорость реакции</td>
+            <td class="chem">v</td>
+            <td class="chem">v = |ΔC| / Δt</td>
+            <td>кинетика</td>
+          </tr>
+          <tr>
+            <td>тепловой эффект</td>
+            <td class="chem">Q</td>
+            <td class="chem">по термохимическому уравнению или Q = cmΔt</td>
+            <td>термохимия, калориметрия</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <caption>таблица типичных ошибок по химии</caption>
+        <thead>
+          <tr>
+            <th>ошибка</th>
+            <th>как проявляется</th>
+            <th>что делать учителю</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>не уравнивают реакцию</td>
+            <td>коэффициенты не совпадают, расчёт неверный</td>
+            <td>требовать запись уравнения до расчёта, проверять по атомам</td>
+          </tr>
+          <tr>
+            <td>путают массу и количество вещества</td>
+            <td>сразу подставляют граммы в пропорцию уравнения</td>
+            <td>вводить обязательный переход m → n = m / M</td>
+          </tr>
+          <tr>
+            <td>не учитывают избыток реагента</td>
+            <td>считают по обоим веществам</td>
+            <td>тренировать сравнение n / коэффициент и выбор вещества в недостатке</td>
+          </tr>
+          <tr>
+            <td>ошибаются в молярной массе</td>
+            <td>неверно складывают атомные массы</td>
+            <td>использовать таблицу элементов, проверять индексы</td>
+          </tr>
+          <tr>
+            <td>путают раствор и вещество</td>
+            <td>берут массу раствора вместо массы вещества</td>
+            <td>вводить запись: m(вещ.) = m(р-ра) · ω / 100%</td>
+          </tr>
+          <tr>
+            <td>не знают органические классы</td>
+            <td>не определяют функциональную группу</td>
+            <td>работать по таблице общих формул и структурных групп</td>
+          </tr>
+          <tr>
+            <td>смешивают окислитель и восстановитель</td>
+            <td>неверно определяют степени окисления</td>
+            <td>сначала таблица степеней окисления, потом электронный баланс</td>
+          </tr>
+          <tr>
+            <td>не указывают агрегатное состояние</td>
+            <td>в термохимических уравнениях теряется смысл теплового эффекта</td>
+            <td>требовать пометки: тв., ж., г., р-р</td>
+          </tr>
+          <tr>
+            <td>не описывают новые величины</td>
+            <td>в развёрнутом ответе появляются необъяснённые буквы</td>
+            <td>вводить правило: каждая новая величина должна быть пояснена</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> в критериях оценивания расчётных задач указано, что должны быть
+          описаны все вновь вводимые в решении буквенные обозначения физических величин,
+          за исключением стандартных обозначений, констант и величин, указанных в условии.
+          При этом используемые обозначения должны соответствовать стандартным обозначениям
+          кодификатора.
+        </p>
+      </div>
+    </section>
+
+    <section id="methods">
+      <h2>12. методика организации учебной деятельности</h2>
+      <p>
+        При организации целенаправленной работы с обучающимися, которые имеют низкий
+        уровень теоретической подготовки по химии, наряду с повторением, систематизацией
+        и обобщением знаний целесообразно предусмотреть корректировку пробелов в знаниях.
+      </p>
+
+      <h3>ключевые методические приёмы</h3>
+      <ul>
+        <li>комментирование обучающимся своих мыслительных операций в процессе выполнения заданий;</li>
+        <li>анализ формулировки условия задания: поиск ключевых слов, уяснение вопросов;</li>
+        <li>запись химических формул и уравнений реакций даже тогда, когда это не требуется напрямую;</li>
+        <li>использование структурных формул органических веществ, однозначно определяющих порядок связи атомов;</li>
+        <li>постепенная систематизация знаний с выделением главного и установлением причинно-следственных связей;</li>
+        <li>обобщение материала разделов: химическая связь и строение вещества, закономерности протекания химических реакций, методы познания в химии;</li>
+        <li>работа с малыми группами для взаимопроверки уравнений и объяснения решения;</li>
+        <li>использование тематических наборов заданий из открытого банка, а не только типовых вариантов.</li>
+      </ul>
+
+      <h3>этапы работы над заданием</h3>
+      <ol class="algorithm">
+        <li>внимательно прочитать условие, выделить ключевые слова;</li>
+        <li>уяснить, на какие вопросы нужно ответить;</li>
+        <li>понять, какой теоретический и фактологический материал послужит основой для ответа;</li>
+        <li>записать химические формулы и уравнения реакций;</li>
+        <li>выполнить вычисления или рассуждения;</li>
+        <li>зафиксировать ответ с учётом требований к оформлению;</li>
+        <li>проверить реалистичность результата и соответствие вопросу.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          После прохождения всех этапов решения задания у обучающегося должно сформироваться
+          внутреннее убеждение: <strong>«Я сделал задание верно!»</strong>
+        </p>
+      </div>
+
+      <h3>работа с расчётными задачами</h3>
+      <p>
+        Решение расчётной задачи — наиболее значимый результат освоения курса химии.
+        В процессе обучения отбор задач целесообразно осуществлять, базируясь на выделении
+        трёх последовательных групп по характеру деятельности:
+      </p>
+      <ul>
+        <li>использование изученного алгоритма решения задачи;</li>
+        <li>комбинирование различных изученных алгоритмов;</li>
+        <li>выбор собственного алгоритма решения.</li>
+      </ul>
+      <p>
+        По используемому контексту различают типовые учебные ситуации, изменённые ситуации
+        и новые ситуации. Начинать нужно с задач на использование только что изученного
+        алгоритма и с типовой учебной ситуации, но нельзя полностью повторять формулировки
+        уже решённых задач.
+      </p>
+
+      <table>
+        <caption>как усилить традиционное упражнение по химии</caption>
+        <thead>
+          <tr>
+            <th>традиционный вариант</th>
+            <th>усиленный вариант</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Определите класс вещества.</td>
+            <td>
+              Определите класс вещества. По каким признакам вы его узнали? Какая формула,
+              какая группа, какой ион подтверждает ваш вывод?
+            </td>
+          </tr>
+          <tr>
+            <td>Расставьте коэффициенты в уравнении.</td>
+            <td>
+              Расставьте коэффициенты. Какой тип реакции? Изменились ли степени окисления?
+              Как проверить баланс по атомам и заряду?
+            </td>
+          </tr>
+          <tr>
+            <td>Решите задачу на массовую долю.</td>
+            <td>
+              Решите задачу. Какая масса относится к веществу, а какая к раствору?
+              Проверьте единицы и реалистичность ответа.
+            </td>
+          </tr>
+          <tr>
+            <td>Определите продукт реакции.</td>
+            <td>
+              Определите продукт. Какие исходные вещества реагируют? Есть ли избыток?
+              Какая реакция возможна при разных условиях?
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="assessment">
+      <h2>13. формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику понять,
+        насколько успешно идёт сам учебный процесс, а не только зафиксировать итоговый результат.
+      </p>
+
+      <h3>принципы</h3>
+      <ul>
+        <li>оценивание ученика относительно его самого, а не относительно других;</li>
+        <li>проверка развития навыков, а не приписывание способностей;</li>
+        <li>быстрая и оперативная обратная связь;</li>
+        <li>поиск лучших учебных достижений, а не только типичных ошибок;</li>
+        <li>открытость и понятность критериев;</li>
+        <li>регулярность: оценивание встроено в урок, а не только в контрольную работу;</li>
+        <li>участие ученика в самооценке и взаимопроверке.</li>
+      </ul>
+
+      <table>
+        <caption>виды оценивания на уроках химии</caption>
+        <thead>
+          <tr>
+            <th>вид</th>
+            <th>когда проводится</th>
+            <th>цель</th>
+            <th>инструменты</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>предварительное</td>
+            <td>в начале года или перед новой темой.</td>
+            <td>
+              выяснить уровень готовности, обнаружить пробелы в формулах, классах веществ,
+              расчётах, уравнениях.
+            </td>
+            <td>
+              мини-диагностика, устная проверка, таблица «знаю / не знаю», простая расчётная задача.
+            </td>
+          </tr>
+          <tr>
+            <td>текущее</td>
+            <td>в процессе обучения.</td>
+            <td>
+              констатировать достижения, корректировать способ действия, развивать самоконтроль.
+            </td>
+            <td>
+              карточки с алгоритмом, взаимопроверка уравнений, анализ ошибки, самооценка решения.
+            </td>
+          </tr>
+          <tr>
+            <td>промежуточное</td>
+            <td>после большой темы или части курса.</td>
+            <td>
+              проверить соответствие результата требованиям и довести до нужного уровня.
+            </td>
+            <td>
+              опорная таблица, цепочка превращений, мини-проект, защита расчётной задачи.
+            </td>
+          </tr>
+          <tr>
+            <td>итоговое</td>
+            <td>после изучения курса или его части.</td>
+            <td>
+              зафиксировать уровень освоения знаний и умений.
+            </td>
+            <td>
+              комбинированная проверочная работа, разбор типичных ошибок, тест с комментарием.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит правило или формулу, записывает верное уравнение,
+          приводит свой пример и исправляет расчёт.
+        </p>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>14. чек-лист учителя химии</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля обучающихся
+        рискует не преодолеть минимальный порог. Пункты можно отмечать прямо на странице.
+        Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">проведена диагностика: чтение условия, формулы, уравнения, расчёты, органика, самоконтроль.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены тематические наборы заданий из открытого банка ФИПИ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">на уроках используется вопрос «Как ты это узнал по формуле, таблице, уравнению или свойству?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют записывать электронные формулы и объяснять строение атома.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается определение степеней окисления по формулам.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">в неорганике ученики классифицируют вещества и записывают уравнения реакций.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">в органике ученики используют структурные формулы и качественные реакции.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается классификация химических реакций по разным признакам.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">разбирается скорость реакции и химическое равновесие, принцип Ле Шателье.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">есть системная работа с формулами для расчётов: m, n, V, ω, ρ, η.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют переводить массу в количество вещества и обратно.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">при избытке реагента ученики умеют определять вещество в недостатке.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">качественные реакции разбираются через признак, а не только через название реактива.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">тестовые задания сопровождаются комментарием с привлечением теории.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">развёрнутый ответ оформляется по схеме: уравнение → расчёт → ответ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики проверяют единицы измерения и реалистичность ответа.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>15. о проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей химии, методистов,
+            классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется химическому языку, классификации веществ, таблицам,
+            формулам, уравнениям реакций и оформлению решения.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>актуальность</h3>
+          <p>
+            Основой служат методические рекомендации по анализу типичных ошибок участников ЕГЭ
+            по химии. Формат экзаменационных заданий может изменяться, поэтому перед практическим
+            использованием нужно сверять нумерацию заданий и критерии с действующей спецификацией.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит рекламы
+            и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>16. поддержать проект</h2>
+      <div class="support-card">
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>телефон для перевода:</strong></span>
+          <a class="phone" href="tel:+79202275676">+7 920 227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по химии • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "+7 920 227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("номер скопирован в буфер обмена.");
+        } else {
+          showToast("не удалось скопировать. номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("не удалось скопировать. номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
